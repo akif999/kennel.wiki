@@ -2,7 +2,7 @@ Welcome to the kennel wiki!
 
 # KENNEL
 
-Kennel is simple text editor, has mode like vi editor.
+Kennel will be a simple text editor, has mode like 'vi' editor.
 It will contains command line text processor.
 
 Now, developing...
